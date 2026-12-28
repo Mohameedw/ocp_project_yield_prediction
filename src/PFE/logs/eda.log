@@ -1,0 +1,48 @@
+2026-04-27 09:42:32 | INFO     | EDA pipeline started  ANAPHOS / OCP Group
+2026-04-27 09:42:32 | INFO     | Run date : 2026-04-27 09:42:32
+2026-04-27 09:42:32 | INFO     | ======================================================================
+2026-04-27 09:42:32 | INFO     |   SECTION: PI TIME-SERIES — Loading
+2026-04-27 09:42:32 | INFO     | ======================================================================
+2026-04-27 09:42:32 | WARNING  | [pi_15m] File not found: c:\Users\Meed\Documents\OCP_Project_Yield_Prediction\src\datasets\pi_15m.csv
+2026-04-27 09:42:32 | WARNING  | [pi_30m] File not found: c:\Users\Meed\Documents\OCP_Project_Yield_Prediction\src\datasets\pi_30m.csv
+2026-04-27 09:42:32 | WARNING  | [pi_1d] File not found: c:\Users\Meed\Documents\OCP_Project_Yield_Prediction\src\datasets\pi_1d.csv
+2026-04-27 09:42:32 | WARNING  | [pi_7d] File not found: c:\Users\Meed\Documents\OCP_Project_Yield_Prediction\src\datasets\pi_7d.csv
+2026-04-27 09:42:32 | INFO     | ======================================================================
+2026-04-27 09:42:32 | INFO     |   SECTION: PI TIME-SERIES — Coverage & Shape
+2026-04-27 09:42:32 | INFO     | ======================================================================
+2026-04-27 09:42:32 | INFO     | [PI Coverage]
+Empty DataFrame
+Columns: []
+Index: []
+2026-04-27 09:42:32 | INFO     | ======================================================================
+2026-04-27 09:42:32 | INFO     |   SECTION: PI TIME-SERIES — Missing Values
+2026-04-27 09:42:32 | INFO     | ======================================================================
+2026-04-27 09:42:32 | INFO     | ======================================================================
+2026-04-27 09:42:32 | INFO     |   SECTION: PI TIME-SERIES — Descriptive Statistics
+2026-04-27 09:42:32 | INFO     | ======================================================================
+2026-04-27 09:42:32 | INFO     | ======================================================================
+2026-04-27 09:42:32 | INFO     |   SECTION: PI TIME-SERIES — Target (SO2) Analysis
+2026-04-27 09:42:32 | INFO     | ======================================================================
+2026-04-27 09:42:33 | INFO     | ======================================================================
+2026-04-27 09:42:33 | INFO     |   SECTION: PI TIME-SERIES — Correlations
+2026-04-27 09:42:33 | INFO     | ======================================================================
+2026-04-27 09:42:33 | INFO     | ======================================================================
+2026-04-27 09:42:33 | INFO     |   SECTION: PI TIME-SERIES — Outlier Analysis
+2026-04-27 09:42:33 | INFO     | ======================================================================
+2026-04-27 09:42:33 | INFO     | ======================================================================
+2026-04-27 09:42:33 | INFO     |   SECTION: PHOSPHORIC ACID (ACP) DATASETS
+2026-04-27 09:42:33 | INFO     | ======================================================================
+2026-04-27 09:42:33 | WARNING  | [ACP54] File not found: c:\Users\Meed\Documents\OCP_Project_Yield_Prediction\src\res\datasets\ACP54.csv
+2026-04-27 09:42:33 | WARNING  | [ACP_P2O5] File not found: c:\Users\Meed\Documents\OCP_Project_Yield_Prediction\src\res\datasets\ACP_P2O5.csv
+2026-04-27 09:42:33 | INFO     | ======================================================================
+2026-04-27 09:42:33 | INFO     |   SECTION: G10 ROCK COMPOSITION
+2026-04-27 09:42:33 | INFO     | ======================================================================
+2026-04-27 09:42:33 | WARNING  | [G10] File not found: c:\Users\Meed\Documents\OCP_Project_Yield_Prediction\src\res\datasets\G10.csv
+2026-04-27 09:42:33 | WARNING  | [RF_G10] File not found: c:\Users\Meed\Documents\OCP_Project_Yield_Prediction\src\res\datasets\RF_G10_0.csv
+2026-04-27 09:42:33 | INFO     | ======================================================================
+2026-04-27 09:42:33 | INFO     |   SECTION: PHOSPHORIC EXCEL DATASET
+2026-04-27 09:42:33 | INFO     | ======================================================================
+2026-04-27 09:42:33 | WARNING  | [phospho_excel] Not found: c:\Users\Meed\Documents\OCP_Project_Yield_Prediction\src\data_phosphoric\datasets.xlsx
+2026-04-27 09:42:33 | INFO     | ======================================================================
+2026-04-27 09:42:33 | INFO     |   SECTION: COMPARATIVE ANALYSIS
+2026-04-27 09:42:33 | INFO     | ======================================================================

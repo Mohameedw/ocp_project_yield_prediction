@@ -1,0 +1,249 @@
+[2026-05-27 20:26:54,640] INFO - ======================================================================
+[2026-05-27 20:26:54,641] INFO - Data Preprocessing Pipeline — ANAPHOS | OCP Group
+[2026-05-27 20:26:54,641] INFO - Start time: 2026-05-27 20:26:54
+[2026-05-27 20:26:54,642] INFO - Log file: PFE/logs\preprocessing.log
+[2026-05-27 20:26:54,642] INFO - ======================================================================
+[2026-05-27 20:26:54,643] INFO - Libraries loaded successfully.
+[2026-05-27 20:26:54,663] INFO - 
+======================================================================
+[2026-05-27 20:26:54,664] INFO - STEP 1: Load Raw Data
+[2026-05-27 20:26:54,665] INFO - ======================================================================
+[2026-05-27 20:26:54,667] INFO - Raw data shape: (153, 37)
+[2026-05-27 20:26:54,669] INFO - Data types:
+TAGS             str
+01PT046H         str
+01PT046H.1       str
+024_B            str
+024_B.1          str
+01PT005H_B       str
+01PT005H_B.1     str
+01TT103BH        str
+01TT103BH.1      str
+01PT004H         str
+01PT004H.1       str
+01TT106AH        str
+01TT106AH.1      str
+01TT106BH        str
+01TT106BH.1      str
+01TT107AH        str
+01TT107AH.1      str
+01TT107BH        str
+01TT107BH.1      str
+01TT108AH        str
+01TT108AH.1      str
+01TT108BH        str
+01TT108BH.1      str
+01TT109AH        str
+01TT109AH.1      str
+01TT109BH        str
+01TT109BH.1      str
+01PDI053H_B      str
+01PDI053H_B.1    str
+01PDI054H_B      str
+01PDI054H_B.1    str
+01PDI055H_B      str
+01PDI055H_B.1    str
+01PDI056H_B      str
+01PDI056H_B.1    str
+ENV_003_B        str
+ENV_003_B.1      str
+dtype: object
+[2026-05-27 20:26:54,674] INFO - Memory usage: 0.08 MB
+[2026-05-27 20:26:54,678] INFO - First row sample:
+TAGS             2020-05-02 00:00:00
+01PT046H                   12.586736
+01PT046H.1                0.25330082
+024_B                      52.135975
+024_B.1                    0.5891956
+01PT005H_B                 597.06195
+01PT005H_B.1               4.5130844
+01TT103BH                        NaN
+01TT103BH.1                      NaN
+01PT004H                   4243.7134
+01PT004H.1                 24.826422
+01TT106AH                  427.93073
+01TT106AH.1                1.1936206
+01TT106BH                   622.8669
+01TT106BH.1                1.5951012
+01TT107AH                  450.68607
+01TT107AH.1                0.9688186
+01TT107BH                    538.216
+01TT107BH.1                0.9623705
+01TT108AH                   441.4998
+01TT108AH.1                1.7683322
+01TT108BH                   467.7178
+01TT108BH.1                2.0892265
+01TT109AH                  426.83734
+01TT109AH.1                 2.054131
+01TT109BH                   457.6814
+01TT109BH.1                2.1804442
+01PDI053H_B                      NaN
+01PDI053H_B.1                    NaN
+01PDI054H_B                      NaN
+01PDI054H_B.1                    NaN
+01PDI055H_B                      NaN
+01PDI055H_B.1                    NaN
+01PDI056H_B                      NaN
+01PDI056H_B.1                    NaN
+ENV_003_B                  287.35718
+ENV_003_B.1                33.297836
+Name: 0, dtype: str
+[2026-05-27 20:26:54,721] INFO - 
+======================================================================
+[2026-05-27 20:26:54,722] INFO - STEP 2: Missing Values Analysis & Column Dropping
+[2026-05-27 20:26:54,723] INFO - ======================================================================
+[2026-05-27 20:26:54,724] INFO - Missing values (%) per column:
+01PDI056H_B      100.000000
+01PDI055H_B.1    100.000000
+01PDI055H_B      100.000000
+01PDI054H_B.1    100.000000
+01PDI054H_B      100.000000
+01PDI053H_B.1    100.000000
+01PDI056H_B.1    100.000000
+01PDI053H_B      100.000000
+01TT103BH.1       28.104575
+01TT103BH         28.104575
+01PT046H          14.379085
+01PT046H.1        14.379085
+024_B             14.379085
+01TT108AH.1       14.379085
+024_B.1           14.379085
+01PT005H_B.1      14.379085
+01PT005H_B        14.379085
+01PT004H          14.379085
+01PT004H.1        14.379085
+01TT106AH         14.379085
+01TT106AH.1       14.379085
+01TT109BH         14.379085
+01TT108AH         14.379085
+01TT107BH.1       14.379085
+01TT107BH         14.379085
+01TT107AH.1       14.379085
+01TT107AH         14.379085
+01TT106BH.1       14.379085
+01TT106BH         14.379085
+01TT108BH.1       14.379085
+01TT109BH.1       14.379085
+01TT109AH         14.379085
+01TT109AH.1       14.379085
+ENV_003_B         14.379085
+01TT108BH         14.379085
+ENV_003_B.1       14.379085
+TAGS               0.000000
+dtype: float64
+[2026-05-27 20:26:55,306] INFO - Saved: reports/preprocessing_missing_values.png
+[2026-05-27 20:26:55,521] INFO - Threshold: 80%
+[2026-05-27 20:26:55,538] INFO - Columns to drop: ['01PDI056H_B', '01PDI055H_B.1', '01PDI055H_B', '01PDI054H_B.1', '01PDI054H_B', '01PDI053H_B.1', '01PDI056H_B.1', '01PDI053H_B']
+[2026-05-27 20:26:55,538] INFO - Number of columns to drop: 8
+[2026-05-27 20:26:55,540] INFO - Data shape after dropping columns with >80% missing: (153, 29)
+[2026-05-27 20:26:55,550] INFO - 
+======================================================================
+[2026-05-27 20:26:55,551] INFO - STEP 3: Handle Missing Values (Imputation)
+[2026-05-27 20:26:55,552] INFO - ======================================================================
+[2026-05-27 20:26:55,554] INFO - Total missing values before imputation: 658
+[2026-05-27 20:26:55,555] INFO - Date columns detected: []
+[2026-05-27 20:26:55,562] INFO - Applied linear interpolation to 28 numeric columns
+[2026-05-27 20:26:55,570] INFO - Applied forward-fill and backward-fill for remaining NaNs
+[2026-05-27 20:26:55,572] INFO - Total missing values after imputation: 0
+[2026-05-27 20:26:55,573] INFO - Missing values reduction: 658 (100.0%)
+[2026-05-27 20:26:55,587] INFO - 
+======================================================================
+[2026-05-27 20:26:55,587] INFO - STEP 4: Target Variable Check & Row Filtering
+[2026-05-27 20:26:55,588] INFO - ======================================================================
+[2026-05-27 20:26:55,589] INFO - Target variable candidates: ['ENV_003_B', 'ENV_003_B.1']
+[2026-05-27 20:26:55,590] INFO - Selected target column: ENV_003_B
+[2026-05-27 20:26:55,591] INFO - Rows with valid target: 153 / 153 (100.0%)
+[2026-05-27 20:26:55,592] INFO - Data shape after removing rows without target: (153, 29)
+[2026-05-27 20:26:55,592] INFO - Rows dropped: 0
+[2026-05-27 20:26:55,593] INFO - Target variable statistics:
+[2026-05-27 20:26:55,593] INFO -   Mean: 301.088
+[2026-05-27 20:26:55,594] INFO -   Std:  81.850
+[2026-05-27 20:26:55,594] INFO -   Min:  59.337
+[2026-05-27 20:26:55,595] INFO -   Max:  413.635
+[2026-05-27 20:26:55,608] INFO - 
+======================================================================
+[2026-05-27 20:26:55,608] INFO - STEP 5: Outlier Detection & Removal (Percentile Clipping)
+[2026-05-27 20:26:55,609] INFO - ======================================================================
+[2026-05-27 20:26:55,609] INFO - Rows before outlier clipping: 153
+[2026-05-27 20:26:55,610] INFO - Method: Percentile-based clipping (1–99%)
+[2026-05-27 20:26:55,611] INFO - Rationale: IQR (1.5×) too aggressive per EDA; percentile method better preserves process events
+[2026-05-27 20:26:55,672] INFO - Columns with clipped values: 28
+[2026-05-27 20:26:55,673] INFO -   01PT046H: 4 values clipped
+[2026-05-27 20:26:55,674] INFO -   01PT046H.1: 4 values clipped
+[2026-05-27 20:26:55,675] INFO -   024_B: 4 values clipped
+[2026-05-27 20:26:55,675] INFO -   024_B.1: 4 values clipped
+[2026-05-27 20:26:55,676] INFO -   01PT005H_B: 4 values clipped
+[2026-05-27 20:26:55,677] INFO - Data shape after clipping: (153, 29)
+[2026-05-27 20:26:55,677] INFO - Rows affected by clipping: 28 columns
+[2026-05-27 20:26:55,691] INFO - 
+======================================================================
+[2026-05-27 20:26:55,692] INFO - STEP 6: Feature Scaling & PCA
+[2026-05-27 20:26:55,693] INFO - ======================================================================
+[2026-05-27 20:26:55,694] INFO - Features shape: (153, 27)
+[2026-05-27 20:26:55,694] INFO - Numeric features: ['01PT046H', '01PT046H.1', '024_B', '024_B.1', '01PT005H_B', '01PT005H_B.1', '01TT103BH', '01TT103BH.1', '01PT004H', '01PT004H.1', '01TT106AH', '01TT106AH.1', '01TT106BH', '01TT106BH.1', '01TT107AH', '01TT107AH.1', '01TT107BH', '01TT107BH.1', '01TT108AH', '01TT108AH.1', '01TT108BH', '01TT108BH.1', '01TT109AH', '01TT109AH.1', '01TT109BH', '01TT109BH.1', 'ENV_003_B.1']
+[2026-05-27 20:26:55,698] INFO - Features standardized:
+[2026-05-27 20:26:55,699] INFO -   Mean: 0.000000
+[2026-05-27 20:26:55,700] INFO -   Std:  1.000000
+[2026-05-27 20:26:55,701] INFO - Scaler saved (can be reused for new data)
+[2026-05-27 20:26:55,718] INFO - PCA Analysis (95% variance threshold):
+[2026-05-27 20:26:55,719] INFO -   Original features: 27
+[2026-05-27 20:26:55,719] INFO -   Components for 95% variance: 11
+[2026-05-27 20:26:55,720] INFO -   Variance explained: 0.9566
+[2026-05-27 20:26:55,721] INFO -   Dimensionality reduction: 59.3%
+[2026-05-27 20:26:55,721] INFO - Variance explained per component (first 10):
+[2026-05-27 20:26:55,722] INFO -   PC1: 0.4975
+[2026-05-27 20:26:55,722] INFO -   PC2: 0.1421
+[2026-05-27 20:26:55,723] INFO -   PC3: 0.0765
+[2026-05-27 20:26:55,723] INFO -   PC4: 0.0545
+[2026-05-27 20:26:55,724] INFO -   PC5: 0.0450
+[2026-05-27 20:26:55,724] INFO -   PC6: 0.0391
+[2026-05-27 20:26:55,725] INFO -   PC7: 0.0311
+[2026-05-27 20:26:55,725] INFO -   PC8: 0.0241
+[2026-05-27 20:26:55,725] INFO -   PC9: 0.0196
+[2026-05-27 20:26:55,726] INFO -   PC10: 0.0154
+[2026-05-27 20:26:55,928] INFO - Saved: reports/preprocessing_pca_variance.png
+[2026-05-27 20:26:56,045] INFO - PCA transformation applied:
+[2026-05-27 20:26:56,046] INFO -   Input shape: (153, 27)
+[2026-05-27 20:26:56,048] INFO -   Output shape: (153, 11)
+[2026-05-27 20:26:56,050] INFO -   PCA components created: ['PC1', 'PC2', 'PC3', 'PC4', 'PC5', 'PC6', 'PC7', 'PC8', 'PC9', 'PC10', 'PC11']
+[2026-05-27 20:26:56,071] INFO - 
+======================================================================
+[2026-05-27 20:26:56,073] INFO - STEP 7: Assemble Final Dataset
+[2026-05-27 20:26:56,074] INFO - ======================================================================
+[2026-05-27 20:26:56,077] INFO - Final cleaned dataset shape: (153, 12)
+[2026-05-27 20:26:56,078] INFO - Columns: ['PC1', 'PC2', 'PC3', 'PC4', 'PC5', 'PC6', 'PC7', 'PC8', 'PC9', 'PC10', 'PC11', 'target']
+[2026-05-27 20:26:56,078] INFO - Target variable statistics:
+[2026-05-27 20:26:56,080] INFO -   Mean: 301.338
+[2026-05-27 20:26:56,081] INFO -   Std:  80.848
+[2026-05-27 20:26:56,082] INFO -   Min:  93.146
+[2026-05-27 20:26:56,083] INFO -   Max:  402.192
+[2026-05-27 20:26:56,112] INFO - Dataset saved successfully!
+[2026-05-27 20:26:56,113] INFO -   Path: data/processed/pi_7d_clean.csv
+[2026-05-27 20:26:56,114] INFO -   File size: 0.03 MB
+[2026-05-27 20:26:56,114] INFO -   Shape: 153 rows × 12 columns
+[2026-05-27 20:26:56,115] INFO - Cleaned dataset ready for modeling in: 3_data_modeling.ipynb
+[2026-05-27 20:26:56,175] INFO - Saved inference artifacts:
+[2026-05-27 20:26:56,176] INFO -   models/scaler.pkl          (27 features)
+[2026-05-27 20:26:56,177] INFO -   models/pca.pkl             (11 components)
+[2026-05-27 20:26:56,178] INFO -   models/feature_order.pkl   (column order)
+[2026-05-27 20:26:56,178] INFO -   models/feature_ranges.pkl  (1/50/99 percentile per feature)
+[2026-05-27 20:26:56,192] INFO - 
+======================================================================
+[2026-05-27 20:26:56,193] INFO - PREPROCESSING SUMMARY
+[2026-05-27 20:26:56,194] INFO - ======================================================================
+[2026-05-27 20:26:56,195] INFO - Input:  153 rows × 37 columns
+[2026-05-27 20:26:56,195] INFO - Output: 153 rows × 12 columns
+[2026-05-27 20:26:56,196] INFO - 
+Transformations applied:
+[2026-05-27 20:26:56,197] INFO -   1. Dropped columns (>80% missing): 8 columns
+[2026-05-27 20:26:56,198] INFO -   2. Imputed missing values via linear interpolation + forward-fill
+[2026-05-27 20:26:56,198] INFO -   3. Removed rows without target: 0 rows
+[2026-05-27 20:26:56,199] INFO -   4. Clipped outliers (percentile 1–99%): 28 columns affected
+[2026-05-27 20:26:56,200] INFO -   5. Scaled features (StandardScaler)
+[2026-05-27 20:26:56,375] INFO - 
+Output file: data/processed/pi_7d_clean.csv
+[2026-05-27 20:26:56,376] INFO - Ready for modeling in: 3_data_modeling.ipynb
+[2026-05-27 20:26:56,376] INFO - ======================================================================
+[2026-05-27 20:26:56,377] INFO - End time: 2026-05-27 20:26:56
+[2026-05-27 20:26:56,377] INFO - Preprocessing complete!
+[2026-05-27 20:26:56,378] INFO - ======================================================================
